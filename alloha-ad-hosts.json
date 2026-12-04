@@ -1,1 +1,6 @@
-
+{
+  "version": 1,
+  "hosts": [
+    "res35.traffer.net"
+  ]
+}
