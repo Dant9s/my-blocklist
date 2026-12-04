@@ -1,6 +1,7 @@
 {
   "version": 1,
   "hosts": [
-    "res35.traffer.net"
+    "res35.traffer.net",
+    "code.21wiz.com"
   ]
 }
